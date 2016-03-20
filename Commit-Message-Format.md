@@ -1,4 +1,3 @@
-## Commit Message Format
 Commit message 都包括三个部分：Header，Body 和 Footer。
 
 ```
